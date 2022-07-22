@@ -1,4 +1,4 @@
-## Welcome to the wiki :bookmark_tabs:
+## Wiki :bookmark_tabs:
 
 ## Data Sources
 
